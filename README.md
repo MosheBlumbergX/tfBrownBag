@@ -45,6 +45,15 @@ chain of Terraform-built networking works.
 
 To use kubectl against the demo cluster: `export KUBECONFIG=$PWD/.kubeconfig`.
 
+To present the slides (Slidev, needs Node 20+):
+
+```bash
+make slides                  # installs dependencies on first run, serves http://localhost:3030
+```
+
+The deck lives in `slides/slides.md`. Stop it with Ctrl+C. No cloud credentials
+are needed.
+
 | | Command | What happens |
 |---|---|---|
 | 0 | `make preflight` | Checks the target account can actually do this: VPC/EIP/TGW/IGW quota headroom, service control policies, and that the Confluent Cloud key works |
