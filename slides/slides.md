@@ -192,15 +192,15 @@ change on a Friday afternoon.
 
 <div class="grid grid-cols-2 gap-10 mt-6">
 <div class="files">
-<b>versions.tf</b>  <span>providers and their versions</span><br/>
-<b>variables.tf</b>  <span>inputs, with types and validation</span><br/>
-<b>locals.tf</b>  <span>the mandatory tag set, once</span><br/>
-<b>network.tf</b>  <span>hub and spoke VPCs</span><br/>
-<b>tgw.tf</b>  <span>Transit Gateway + routes</span><br/>
-<b>eks.tf</b>  <span>cluster, addons, node group</span><br/>
-<b>privatelink.tf</b>  <span>gateway → endpoint → access point → DNS</span><br/>
-<b>confluent.tf</b>  <span>environment, cluster, identities</span><br/>
-<b>outputs.tf</b>  <span>the published interface</span>
+<b>versions.tf</b><span>providers and their versions</span>
+<b>variables.tf</b><span>inputs, with types and validation</span>
+<b>locals.tf</b><span>the mandatory tag set, once</span>
+<b>network.tf</b><span>hub and spoke VPCs</span>
+<b>tgw.tf</b><span>Transit Gateway + routes</span>
+<b>eks.tf</b><span>cluster, addons, node group</span>
+<b>privatelink.tf</b><span>gateway → endpoint → access point → DNS</span>
+<b>confluent.tf</b><span>environment, cluster, identities</span>
+<b>outputs.tf</b><span>the published interface</span>
 </div>
 <div>
 

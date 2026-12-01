@@ -377,3 +377,25 @@
 
 .warn { border-color: rgba(251, 191, 36, 0.5) !important; }
 .warn .card-k { color: #fbbf24; }
+
+/* Tighter cards: three stacked in a column (slides 5, 6, 8) must fit the frame. */
+.slidev-layout .card { padding: 0.7rem 1rem; }
+.slidev-layout .card h3 { font-size: 1.15rem; line-height: 1.25; margin: 0.15rem 0 0.25rem; }
+.slidev-layout .card p { font-size: 0.78rem; line-height: 1.4; margin: 0.25rem 0 0; }
+.slidev-layout .card.mt-4 { margin-top: 0.7rem; }
+.slidev-layout .card code { font-size: 0.85em; }
+
+/* Slide 7: file list as a two-column grid so long descriptions wrap inside the column. */
+.files {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 1rem;
+  row-gap: 0.45rem;
+  align-items: baseline;
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+.slidev-layout .grid.grid-cols-2 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+
+/* Long error messages inside a warning card must wrap, not run out of the box. */
+.card.warn p code { white-space: normal; overflow-wrap: anywhere; }
