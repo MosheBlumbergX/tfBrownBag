@@ -14,3 +14,9 @@ teams:
     topics:
       - name: orders
         access: read
+  marketing:
+    topics:
+      - name: orders
+        access: read
+      - name: insights
+        access: write
